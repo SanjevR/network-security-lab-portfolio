@@ -1,0 +1,6 @@
+# Assignment 9. OpenSSH 10.2 speaks SSH version 2 only.
+PubkeyAuthentication yes
+AuthenticationMethods publickey
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no

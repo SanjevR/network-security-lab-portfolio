@@ -1,0 +1,9 @@
+# Synthetic, offline parser fixture. Do not apply.
+*filter
+:INPUT ACCEPT [1:60]
+:FORWARD DROP [0:0]
+:OUTPUT ACCEPT [8:640]
+:LOCAL-POLICY - [0:0]
+-A OUTPUT -j LOCAL-POLICY
+-A LOCAL-POLICY -p tcp --dport 25 -j DROP
+COMMIT
